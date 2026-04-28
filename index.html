@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>르네상스: 인류 문화의 찬란한 재생</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&family=Noto+Sans+KR:wght@300;400;700&display=swap');
+        
+        :root {
+            --renaissance-gold: #c5a059;
+            --renaissance-dark: #2c241e;
+            --renaissance-ivory: #f9f7f2;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: var(--renaissance-ivory);
+            color: var(--renaissance-dark);
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Noto Serif KR', serif;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(44, 36, 30, 0.8), rgba(44, 36, 30, 0.8)),
+                        url('https://images.unsplash.com/photo-1544413647-795055da3940?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(10px);
+            background-color: rgba(249, 247, 242, 0.9);
+            border-bottom: 2px solid var(--renaissance-gold);
+        }
+
+        .renaissance-border {
+            border: 1px solid var(--renaissance-gold);
+            padding: 2rem;
+            position: relative;
+        }
+
+        .renaissance-border::before {
+            content: '❦';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--renaissance-ivory);
+            padding: 0 10px;
+            color: var(--renaissance-gold);
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <nav class="sticky-nav px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-amber-700 tracking-tighter">RENAISSANCE</a>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#about" class="hover:text-amber-600">개요</a>
+                <a href="#humanism" class="hover:text-amber-600">인문주의</a>
+                <a href="#artists" class="hover:text-amber-600">거장들</a>
+                <a href="#tech" class="hover:text-amber-600">혁신</a>
+                <a href="#legacy" class="hover:text-amber-600">유산</a>
+            </div>
+            <button class="md:hidden text-2xl" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-gradient h-[70vh] flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-4xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">다시 태어난 인류의 시대</h1>
+            <p class="text-xl md:text-2xl font-light opacity-90 mb-8">암흑기를 지나 빛의 시대로 나아간 14-16세기 문화적 혁명에 대하여</p>
+            <a href="#about" class="inline-block border-2 border-white px-8 py-3 hover:bg-white hover:text-black transition uppercase tracking-widest text-sm font-bold">탐험 시작하기</a>
+        </div>
+    </header>
+
+    <!-- Introduction Section -->
+    <section id="about" class="py-20 px-6 max-w-5xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">르네상스란 무엇인가?</h2>
+            <div class="w-24 h-1 bg-amber-600 mx-auto"></div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <p class="text-lg leading-relaxed mb-6">
+                    '재생(Rebirth)'을 의미하는 르네상스는 14세기 이탈리아에서 시작되어 유럽 전역으로 확산된 문화, 예술, 과학의 대변혁기입니다. 중세의 신 중심 사고방식에서 벗어나, 고전 고대의 지혜를 재발견하고 '인간'을 중심에 두기 시작했습니다.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-start"><i class="fas fa-check-circle text-amber-600 mt-1 mr-3"></i> <span><strong>피렌체의 시작:</strong> 메디치 가문의 후원으로 꽃피운 예술적 요람</span></li>
+                    <li class="flex items-start"><i class="fas fa-check-circle text-amber-600 mt-1 mr-3"></i> <span><strong>인간 존엄성:</strong> 개인의 능력과 창의성을 중시하는 사고의 전환</span></li>
+                    <li class="flex items-start"><i class="fas fa-check-circle text-amber-600 mt-1 mr-3"></i> <span><strong>과학적 관찰:</strong> 해부학, 원근법 등 사실주의적 접근의 탄생</span></li>
+                </ul>
+            </div>
+            <div class="bg-stone-200 aspect-square rounded-lg flex items-center justify-center p-8">
+                <div class="renaissance-border w-full h-full flex flex-col items-center justify-center text-center">
+                    <h3 class="text-2xl font-serif italic mb-4">"인간은 만물의 척도이다"</h3>
+                    <p class="text-sm text-gray-600">- 인문주의 사상의 핵심 -</p>
+                    <div class="mt-8 text-4xl text-amber-600"><i class="fas fa-users"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Humanism Section -->
+    <section id="humanism" class="py-20 bg-stone-100 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div class="max-w-2xl">
+                    <h2 class="text-4xl font-bold mb-4">인문주의 (Humanism)</h2>
+                    <p class="text-gray-600">지적인 혁명을 이끈 근간 사상</p>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-sm card-hover border-t-4 border-amber-500">
+                    <div class="text-3xl mb-4 text-amber-700"><i class="fas fa-book-open"></i></div>
+                    <h3 class="text-xl font-bold mb-4">고전의 부활</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">그리스와 로마의 문헌을 재수집하고 번역하며, 잊혀졌던 고전 철학과 정치학을 현대에 맞게 재해석했습니다.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm card-hover border-t-4 border-amber-500">
+                    <div class="text-3xl mb-4 text-amber-700"><i class="fas fa-brain"></i></div>
+                    <h3 class="text-xl font-bold mb-4">교육의 혁신</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">언어학, 수사학, 역사학, 윤리학 등 '인문학(Studia Humanitatis)'을 강조하며 다재다능한 인간상을 추구했습니다.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm card-hover border-t-4 border-amber-500">
+                    <div class="text-3xl mb-4 text-amber-700"><i class="fas fa-feather"></i></div>
+                    <h3 class="text-xl font-bold mb-4">마키아벨리와 정치</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">현실적인 권력 구조를 분석한 '군주론'은 종교에서 분리된 현대 정치 사상의 시초가 되었습니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Great Artists Section -->
+    <section id="artists" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">르네상스의 3대 거장</h2>
+            <p class="text-gray-600">인류 예술의 정점에 도달한 이들</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Leonardo -->
+            <div class="group relative overflow-hidden rounded-xl">
+                <div class="bg-stone-800 h-96 flex items-center justify-center text-white text-center p-8 transition duration-500 group-hover:scale-110">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">레오나르도 다 빈치</h3>
+                        <p class="text-sm opacity-70 italic">"만능인의 전형"</p>
+                        <div class="mt-4 border-t border-white/30 pt-4 text-xs leading-relaxed">
+                            모나리자, 최후의 만찬<br>해부학적 정밀함과 스푸마토 기법
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                    <button class="bg-white text-black px-6 py-2 rounded-full font-bold text-sm" onclick="showModal('leonardo')">자세히 보기</button>
+                </div>
+            </div>
+
+            <!-- Michelangelo -->
+            <div class="group relative overflow-hidden rounded-xl">
+                <div class="bg-amber-900 h-96 flex items-center justify-center text-white text-center p-8 transition duration-500 group-hover:scale-110">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">미켈란젤로 부오나로티</h3>
+                        <p class="text-sm opacity-70 italic">"신의 손을 가진 조각가"</p>
+                        <div class="mt-4 border-t border-white/30 pt-4 text-xs leading-relaxed">
+                            다비드상, 시스티나 성당 천장화<br>인체 표현의 극치와 웅장함
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                    <button class="bg-white text-black px-6 py-2 rounded-full font-bold text-sm" onclick="showModal('michelangelo')">자세히 보기</button>
+                </div>
+            </div>
+
+            <!-- Raphael -->
+            <div class="group relative overflow-hidden rounded-xl">
+                <div class="bg-stone-600 h-96 flex items-center justify-center text-white text-center p-8 transition duration-500 group-hover:scale-110">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">라파엘로 산치오</h3>
+                        <p class="text-sm opacity-70 italic">"조화와 균형의 완성자"</p>
+                        <div class="mt-4 border-t border-white/30 pt-4 text-xs leading-relaxed">
+                            아테네 학당, 시스티나 마돈나<br>완벽한 구도와 우아한 미학
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                    <button class="bg-white text-black px-6 py-2 rounded-full font-bold text-sm" onclick="showModal('raphael')">자세히 보기</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovation & Printing Section -->
+    <section id="tech" class="py-20 bg-amber-50 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">기술적 혁명: 구텐베르크의 인쇄술</h2>
+                <div class="w-24 h-1 bg-amber-600 mx-auto"></div>
+            </div>
+            <div class="bg-white p-10 rounded-2xl shadow-xl flex flex-col md:flex-row items-center gap-10">
+                <div class="w-full md:w-1/3 text-6xl text-amber-700 text-center">
+                    <i class="fas fa-print"></i>
+                    <p class="text-lg font-bold mt-4">1450년대</p>
+                </div>
+                <div class="w-full md:w-2/3">
+                    <h3 class="text-2xl font-bold mb-4">지식의 대중화를 이끈 금속 활자</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        요하네스 구텐베르크의 가동 활자 인쇄기는 르네상스의 아이디어가 유럽 전역으로 퍼져나가는 '고속도로' 역할을 했습니다. 이전까지 수도사들이 손으로 필사하던 성경과 책들이 대량 생산되기 시작했습니다.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 text-sm font-medium">
+                        <div class="bg-amber-100 p-3 rounded">문해력 비약적 상승</div>
+                        <div class="bg-amber-100 p-3 rounded">과학 혁명의 밑거름</div>
+                        <div class="bg-amber-100 p-3 rounded">종교 개혁의 도구</div>
+                        <div class="bg-amber-100 p-3 rounded">라틴어 외 자국어 문학 발전</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture & Artistic Techniques -->
+    <section class="py-20 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-bold mb-12 text-center">예술과 과학의 융합 기법</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div class="space-y-8">
+                <div class="flex gap-6">
+                    <div class="bg-amber-600 text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 font-bold">1</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">선원근법 (Linear Perspective)</h3>
+                        <p class="text-gray-600">브루넬레스키가 발견하고 마사치오가 실현한 기법으로, 2차원 평면에 3차원적 깊이감을 부여했습니다.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="bg-amber-600 text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 font-bold">2</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">스푸마토 (Sfumato)</h3>
+                        <p class="text-gray-600">레오나르도가 즐겨 쓴 기법으로, 색과 색 사이의 경계를 연기처럼 부드럽게 처리하여 신비로운 분위기를 만듭니다.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="bg-amber-600 text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 font-bold">3</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">치아로스쿠로 (Chiaroscuro)</h3>
+                        <p class="text-gray-600">강렬한 명암 대비를 통해 대상의 입체감을 극대화하고 드라마틱한 효과를 줍니다.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-stone-200 rounded-xl overflow-hidden shadow-inner flex flex-col items-center justify-center p-12">
+                <div class="text-6xl text-stone-400 mb-6"><i class="fas fa-archway"></i></div>
+                <h3 class="text-2xl font-bold mb-4">르네상스 건축의 유산</h3>
+                <p class="text-center text-gray-600">
+                    필리포 브루넬레스키의 피렌체 성당 돔은 고대 로마의 판테온 이후 최대 규모의 건축 혁명이었습니다. 수학적 비례, 대칭, 그리고 웅장한 아치는 현대 건축의 기초가 되었습니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legacy Section -->
+    <footer id="legacy" class="py-20 bg-stone-900 text-white px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">현대에 미친 의의</h2>
+            <p class="text-gray-400 text-lg leading-relaxed mb-12">
+                르네상스는 단순히 과거의 유물이 아닙니다. 인간의 잠재력에 대한 무한한 신뢰, 과학과 예술의 경계를 넘나드는 융합적 사고, 그리고 비판적 질문을 던지는 지적 호기심은 오늘날의 디지털 시대와 AI 혁명 속에서도 우리에게 가장 필요한 가치입니다.
+            </p>
+            <div class="flex justify-center space-x-6 mb-12">
+                <a href="https://www.uffizi.it" target="_blank" class="text-amber-500 hover:text-amber-400">우피치 미술관</a>
+                <span class="text-gray-700">|</span>
+                <a href="https://www.louvre.fr" target="_blank" class="text-amber-500 hover:text-amber-400">루브르 박물관</a>
+                <span class="text-gray-700">|</span>
+                <a href="https://www.vaticanlibrary.va" target="_blank" class="text-amber-500 hover:text-amber-400">바티칸 도서관</a>
+            </div>
+            <p class="text-sm text-gray-600">© 2024 Renaissance Digital Gallery. Based on historical notebook archives.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Artist Info -->
+    <div id="artist-modal" class="fixed inset-0 bg-black/80 z-[100] hidden flex items-center justify-center p-4">
+        <div class="bg-white max-w-2xl w-full rounded-2xl overflow-hidden relative">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-2xl">&times;</button>
+            <div id="modal-content" class="p-8">
+                <!-- Dynamic Content Here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const artistData = {
+            leonardo: {
+                name: "레오나르도 다 빈치",
+                desc: "1452~1519. 화가, 조각가, 건축가, 음악가, 과학자, 수학자, 공학자, 발명가, 해부학자, 지질학자, 식물학자이자 작가입니다. '호기심의 화신'으로 불리며 인문주의적 가치를 예술과 과학에 모두 투영했습니다.",
+                works: ["모나리자 (La Gioconda)", "최후의 만찬 (The Last Supper)", "비트루비우스적 인간 (Vitruvian Man)"]
+            },
+            michelangelo: {
+                name: "미켈란젤로 부오나로티",
+                desc: "1475~1564. 조각가로서 자신을 정의했으나 회화와 건축에서도 신적인 경지에 도달했습니다. 시스티나 성당의 천장화와 '천지창조'는 인류 예술사에서 가장 거대한 성취 중 하나입니다.",
+                works: ["다비드 (David)", "피에타 (Pieta)", "시스티나 성당 천장화 (Sistine Chapel Ceiling)"]
+            },
+            raphael: {
+                name: "라파엘로 산치오",
+                desc: "1483~1520. 다 빈치와 미켈란젤로의 기법을 흡수하여 가장 고전적이고 조화로운 형태의 르네상스 예술을 완성했습니다. 그의 작품은 우아함과 완벽한 구도로 칭송받습니다.",
+                works: ["아테네 학당 (The School of Athens)", "시스티나의 성모 (Sistine Madonna)", "검은 방울새의 성모 (Madonna of the Goldfinch)"]
+            }
+        };
+
+        function showModal(id) {
+            const artist = artistData[id];
+            const content = document.getElementById('modal-content');
+            content.innerHTML = `
+                <h3 class="text-3xl font-bold mb-4">${artist.name}</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">${artist.desc}</p>
+                <h4 class="font-bold text-amber-700 mb-2">주요 작품:</h4>
+                <ul class="list-disc list-inside text-gray-600 mb-6">
+                    ${artist.works.map(w => `<li>${w}</li>`).join('')}
+                </ul>
+                <button onclick="closeModal()" class="bg-amber-600 text-white px-8 py-2 rounded-lg font-bold">닫기</button>
+            `;
+            document.getElementById('artist-modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('artist-modal').classList.add('hidden');
+        }
+
+        function toggleMobileMenu() {
+            // Simplified for this version
+            alert("메뉴 기능은 데스크톱 뷰에 최적화되어 있습니다.");
+        }
+    </script>
+</body>
+</html>
